@@ -22,7 +22,7 @@ cv:
         studyType: MS
         start_date: 2025-08
         end_date: 2026-12
-        score: "GPA 3.8/4.0"
+        score: "GPA 3.82/4.0"
         courses: "Large Language Models, Advanced NLP, Multimodal Machine Learning, Deep Learning, Cloud Computing, Distributed Systems"
 
       - institution: University of Washington, Information School
