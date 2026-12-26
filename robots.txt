@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://JerryYan123.github.io/sitemap.xml
+Sitemap: https://jerryyan123.github.io/sitemap.xml
